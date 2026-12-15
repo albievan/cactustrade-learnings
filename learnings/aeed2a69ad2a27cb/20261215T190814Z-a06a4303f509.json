@@ -1,0 +1,2086 @@
+{
+  "format": "cactustrade-learnings/1",
+  "system": "aeed2a69ad2a27cb",
+  "uploadedAt": "2026-12-15T19:08:14Z",
+  "appVersion": "0.32.0",
+  "platform": "etoro",
+  "records": [
+    {
+      "scope": "direction_market",
+      "key": "long/ASX",
+      "n": 21,
+      "wins": 15,
+      "sumRbp": 275220
+    },
+    {
+      "scope": "direction_market",
+      "key": "long/LSE",
+      "n": 28,
+      "wins": 13,
+      "sumRbp": 81496
+    },
+    {
+      "scope": "direction_market",
+      "key": "long/NYSE",
+      "n": 255,
+      "wins": 131,
+      "sumRbp": 801682
+    },
+    {
+      "scope": "direction_market",
+      "key": "short/ASX",
+      "n": 8,
+      "wins": 3,
+      "sumRbp": -27612
+    },
+    {
+      "scope": "direction_market",
+      "key": "short/LSE",
+      "n": 16,
+      "wins": 3,
+      "sumRbp": -113867
+    },
+    {
+      "scope": "direction_market",
+      "key": "short/NYSE",
+      "n": 71,
+      "wins": 21,
+      "sumRbp": -250400
+    },
+    {
+      "scope": "instrument",
+      "key": "1001",
+      "symbol": "AAPL",
+      "n": 5,
+      "wins": 2,
+      "sumRbp": 3467
+    },
+    {
+      "scope": "instrument",
+      "key": "1002",
+      "symbol": "GOOG",
+      "n": 6,
+      "wins": 5,
+      "sumRbp": 23305
+    },
+    {
+      "scope": "instrument",
+      "key": "1003",
+      "symbol": "META",
+      "n": 4,
+      "wins": 3,
+      "sumRbp": 44158
+    },
+    {
+      "scope": "instrument",
+      "key": "1004",
+      "symbol": "MSFT",
+      "n": 4,
+      "wins": 1,
+      "sumRbp": -24961
+    },
+    {
+      "scope": "instrument",
+      "key": "10048",
+      "symbol": "HSAI",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -4857
+    },
+    {
+      "scope": "instrument",
+      "key": "1005",
+      "symbol": "AMZN",
+      "n": 7,
+      "wins": 3,
+      "sumRbp": -3527
+    },
+    {
+      "scope": "instrument",
+      "key": "1013",
+      "symbol": "CSCO",
+      "n": 10,
+      "wins": 4,
+      "sumRbp": 11650
+    },
+    {
+      "scope": "instrument",
+      "key": "1020",
+      "symbol": "IBM",
+      "n": 8,
+      "wins": 3,
+      "sumRbp": -18936
+    },
+    {
+      "scope": "instrument",
+      "key": "1021",
+      "symbol": "INTC",
+      "n": 6,
+      "wins": 4,
+      "sumRbp": 97292
+    },
+    {
+      "scope": "instrument",
+      "key": "1027",
+      "symbol": "MRK",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 23600
+    },
+    {
+      "scope": "instrument",
+      "key": "10281",
+      "symbol": "VNDA",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 17234
+    },
+    {
+      "scope": "instrument",
+      "key": "10305",
+      "symbol": "NRIX",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 7682
+    },
+    {
+      "scope": "instrument",
+      "key": "10317",
+      "symbol": "AIP",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 8864
+    },
+    {
+      "scope": "instrument",
+      "key": "1035",
+      "symbol": "WMT",
+      "n": 2,
+      "wins": 1,
+      "sumRbp": 2073
+    },
+    {
+      "scope": "instrument",
+      "key": "1045",
+      "symbol": "TM",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -19536
+    },
+    {
+      "scope": "instrument",
+      "key": "10720",
+      "symbol": "WBT.ASX",
+      "n": 3,
+      "wins": 3,
+      "sumRbp": 92934
+    },
+    {
+      "scope": "instrument",
+      "key": "10736",
+      "symbol": "IREN",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -4019
+    },
+    {
+      "scope": "instrument",
+      "key": "1111",
+      "symbol": "TSLA",
+      "n": 3,
+      "wins": 1,
+      "sumRbp": -15726
+    },
+    {
+      "scope": "instrument",
+      "key": "11155",
+      "symbol": "MAQ.ASX",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 8883
+    },
+    {
+      "scope": "instrument",
+      "key": "11178",
+      "symbol": "SMSD.L",
+      "n": 3,
+      "wins": 3,
+      "sumRbp": 53861
+    },
+    {
+      "scope": "instrument",
+      "key": "1129",
+      "symbol": "WDC",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 30000
+    },
+    {
+      "scope": "instrument",
+      "key": "1130",
+      "symbol": "MU",
+      "n": 2,
+      "wins": 0,
+      "sumRbp": -22079
+    },
+    {
+      "scope": "instrument",
+      "key": "1135",
+      "symbol": "ORCL",
+      "n": 6,
+      "wins": 2,
+      "sumRbp": -21339
+    },
+    {
+      "scope": "instrument",
+      "key": "1137",
+      "symbol": "NVDA",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 21918
+    },
+    {
+      "scope": "instrument",
+      "key": "1143",
+      "symbol": "AMGN",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -10500
+    },
+    {
+      "scope": "instrument",
+      "key": "12163",
+      "symbol": "INGM",
+      "n": 5,
+      "wins": 1,
+      "sumRbp": -6241
+    },
+    {
+      "scope": "instrument",
+      "key": "12167",
+      "symbol": "CRWV",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -8914
+    },
+    {
+      "scope": "instrument",
+      "key": "1365",
+      "symbol": "ARM",
+      "n": 5,
+      "wins": 2,
+      "sumRbp": -13888
+    },
+    {
+      "scope": "instrument",
+      "key": "14282",
+      "symbol": "ALAB",
+      "n": 7,
+      "wins": 5,
+      "sumRbp": 4338
+    },
+    {
+      "scope": "instrument",
+      "key": "14284",
+      "symbol": "QUBT",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 6715
+    },
+    {
+      "scope": "instrument",
+      "key": "14422",
+      "symbol": "Q",
+      "n": 2,
+      "wins": 1,
+      "sumRbp": -4000
+    },
+    {
+      "scope": "instrument",
+      "key": "1452",
+      "symbol": "ABBV",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -5661
+    },
+    {
+      "scope": "instrument",
+      "key": "1485",
+      "symbol": "QCOM",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -10000
+    },
+    {
+      "scope": "instrument",
+      "key": "1501",
+      "symbol": "GM",
+      "n": 7,
+      "wins": 2,
+      "sumRbp": -13926
+    },
+    {
+      "scope": "instrument",
+      "key": "15192",
+      "symbol": "INFQ",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": 0
+    },
+    {
+      "scope": "instrument",
+      "key": "15239",
+      "symbol": "SKHY",
+      "n": 2,
+      "wins": 1,
+      "sumRbp": 12274
+    },
+    {
+      "scope": "instrument",
+      "key": "1538",
+      "symbol": "EXC",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -9090
+    },
+    {
+      "scope": "instrument",
+      "key": "15585",
+      "symbol": "GENB",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 100000
+    },
+    {
+      "scope": "instrument",
+      "key": "15611",
+      "symbol": "CBRS",
+      "n": 7,
+      "wins": 3,
+      "sumRbp": -8732
+    },
+    {
+      "scope": "instrument",
+      "key": "15618",
+      "symbol": "SPCX",
+      "n": 2,
+      "wins": 2,
+      "sumRbp": 26591
+    },
+    {
+      "scope": "instrument",
+      "key": "1594",
+      "symbol": "NEE",
+      "n": 2,
+      "wins": 0,
+      "sumRbp": -2950
+    },
+    {
+      "scope": "instrument",
+      "key": "1612",
+      "symbol": "FE",
+      "n": 2,
+      "wins": 1,
+      "sumRbp": 34057
+    },
+    {
+      "scope": "instrument",
+      "key": "1634",
+      "symbol": "TXN",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 2572
+    },
+    {
+      "scope": "instrument",
+      "key": "1642",
+      "symbol": "D",
+      "n": 2,
+      "wins": 2,
+      "sumRbp": 30545
+    },
+    {
+      "scope": "instrument",
+      "key": "1706",
+      "symbol": "AMAT",
+      "n": 8,
+      "wins": 5,
+      "sumRbp": 117416
+    },
+    {
+      "scope": "instrument",
+      "key": "1730",
+      "symbol": "BWA",
+      "n": 2,
+      "wins": 1,
+      "sumRbp": -20646
+    },
+    {
+      "scope": "instrument",
+      "key": "1796",
+      "symbol": "NTAP",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -7778
+    },
+    {
+      "scope": "instrument",
+      "key": "1832",
+      "symbol": "AMD",
+      "n": 5,
+      "wins": 2,
+      "sumRbp": 22671
+    },
+    {
+      "scope": "instrument",
+      "key": "1906",
+      "symbol": "LRCX",
+      "n": 5,
+      "wins": 1,
+      "sumRbp": -27971
+    },
+    {
+      "scope": "instrument",
+      "key": "2036",
+      "symbol": "GSK.L",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -14502
+    },
+    {
+      "scope": "instrument",
+      "key": "2068",
+      "symbol": "REL.L",
+      "n": 13,
+      "wins": 4,
+      "sumRbp": -29769
+    },
+    {
+      "scope": "instrument",
+      "key": "2113",
+      "symbol": "SGE.L",
+      "n": 14,
+      "wins": 4,
+      "sumRbp": -35528
+    },
+    {
+      "scope": "instrument",
+      "key": "2128",
+      "symbol": "KNOS.L",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -12155
+    },
+    {
+      "scope": "instrument",
+      "key": "2142",
+      "symbol": "OXIG.L",
+      "n": 4,
+      "wins": 1,
+      "sumRbp": -13173
+    },
+    {
+      "scope": "instrument",
+      "key": "2155",
+      "symbol": "INF.L",
+      "n": 2,
+      "wins": 2,
+      "sumRbp": 31422
+    },
+    {
+      "scope": "instrument",
+      "key": "2175",
+      "symbol": "SMSN.L",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -539
+    },
+    {
+      "scope": "instrument",
+      "key": "2481",
+      "symbol": "CIFR",
+      "n": 2,
+      "wins": 2,
+      "sumRbp": 17575
+    },
+    {
+      "scope": "instrument",
+      "key": "2874",
+      "symbol": "GEHC",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 28556
+    },
+    {
+      "scope": "instrument",
+      "key": "3335",
+      "symbol": "NXT.ASX",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 24809
+    },
+    {
+      "scope": "instrument",
+      "key": "3353",
+      "symbol": "ONT.L",
+      "n": 4,
+      "wins": 2,
+      "sumRbp": -1948
+    },
+    {
+      "scope": "instrument",
+      "key": "4121",
+      "symbol": "NXPI",
+      "n": 6,
+      "wins": 5,
+      "sumRbp": 19381
+    },
+    {
+      "scope": "instrument",
+      "key": "4161",
+      "symbol": "SYNA",
+      "n": 3,
+      "wins": 0,
+      "sumRbp": -36544
+    },
+    {
+      "scope": "instrument",
+      "key": "4232",
+      "symbol": "NVS",
+      "n": 3,
+      "wins": 0,
+      "sumRbp": -32074
+    },
+    {
+      "scope": "instrument",
+      "key": "4236",
+      "symbol": "AVGO",
+      "n": 2,
+      "wins": 0,
+      "sumRbp": -14805
+    },
+    {
+      "scope": "instrument",
+      "key": "4244",
+      "symbol": "ASML",
+      "n": 8,
+      "wins": 3,
+      "sumRbp": -15026
+    },
+    {
+      "scope": "instrument",
+      "key": "4289",
+      "symbol": "DLR",
+      "n": 2,
+      "wins": 1,
+      "sumRbp": -8327
+    },
+    {
+      "scope": "instrument",
+      "key": "4294",
+      "symbol": "ANET",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -10842
+    },
+    {
+      "scope": "instrument",
+      "key": "4306",
+      "symbol": "APTV",
+      "n": 2,
+      "wins": 1,
+      "sumRbp": 13832
+    },
+    {
+      "scope": "instrument",
+      "key": "4313",
+      "symbol": "MCHP",
+      "n": 5,
+      "wins": 3,
+      "sumRbp": -1071
+    },
+    {
+      "scope": "instrument",
+      "key": "4317",
+      "symbol": "KLAC",
+      "n": 5,
+      "wins": 3,
+      "sumRbp": 18688
+    },
+    {
+      "scope": "instrument",
+      "key": "4326",
+      "symbol": "CDNS",
+      "n": 4,
+      "wins": 3,
+      "sumRbp": 25038
+    },
+    {
+      "scope": "instrument",
+      "key": "4346",
+      "symbol": "FTNT",
+      "n": 2,
+      "wins": 0,
+      "sumRbp": -20309
+    },
+    {
+      "scope": "instrument",
+      "key": "4358",
+      "symbol": "MRVL",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -12645
+    },
+    {
+      "scope": "instrument",
+      "key": "4389",
+      "symbol": "OKTA",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 14705
+    },
+    {
+      "scope": "instrument",
+      "key": "4397",
+      "symbol": "ON",
+      "n": 6,
+      "wins": 3,
+      "sumRbp": 20521
+    },
+    {
+      "scope": "instrument",
+      "key": "4434",
+      "symbol": "LITE",
+      "n": 3,
+      "wins": 3,
+      "sumRbp": 21732
+    },
+    {
+      "scope": "instrument",
+      "key": "4481",
+      "symbol": "TSM",
+      "n": 5,
+      "wins": 1,
+      "sumRbp": -37061
+    },
+    {
+      "scope": "instrument",
+      "key": "5448",
+      "symbol": "RKT",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 9436
+    },
+    {
+      "scope": "instrument",
+      "key": "5491",
+      "symbol": "ASX",
+      "n": 7,
+      "wins": 2,
+      "sumRbp": -14410
+    },
+    {
+      "scope": "instrument",
+      "key": "5506",
+      "symbol": "CRWD",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 11297
+    },
+    {
+      "scope": "instrument",
+      "key": "5657",
+      "symbol": "SMTC",
+      "n": 7,
+      "wins": 5,
+      "sumRbp": 33474
+    },
+    {
+      "scope": "instrument",
+      "key": "5712",
+      "symbol": "NET",
+      "n": 2,
+      "wins": 0,
+      "sumRbp": -23587
+    },
+    {
+      "scope": "instrument",
+      "key": "6168",
+      "symbol": "COIN",
+      "n": 2,
+      "wins": 0,
+      "sumRbp": -19257
+    },
+    {
+      "scope": "instrument",
+      "key": "6228",
+      "symbol": "ALGM",
+      "n": 4,
+      "wins": 3,
+      "sumRbp": 31823
+    },
+    {
+      "scope": "instrument",
+      "key": "6294",
+      "symbol": "VKTX",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -9761
+    },
+    {
+      "scope": "instrument",
+      "key": "6457",
+      "symbol": "LI",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 44731
+    },
+    {
+      "scope": "instrument",
+      "key": "6459",
+      "symbol": "LSCC",
+      "n": 9,
+      "wins": 2,
+      "sumRbp": -35507
+    },
+    {
+      "scope": "instrument",
+      "key": "6471",
+      "symbol": "MPWR",
+      "n": 8,
+      "wins": 4,
+      "sumRbp": -24506
+    },
+    {
+      "scope": "instrument",
+      "key": "6549",
+      "symbol": "TER",
+      "n": 4,
+      "wins": 2,
+      "sumRbp": 1451
+    },
+    {
+      "scope": "instrument",
+      "key": "6552",
+      "symbol": "TSEM",
+      "n": 3,
+      "wins": 2,
+      "sumRbp": 27734
+    },
+    {
+      "scope": "instrument",
+      "key": "6597",
+      "symbol": "APLE",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -8018
+    },
+    {
+      "scope": "instrument",
+      "key": "6700",
+      "symbol": "XPEV",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 55792
+    },
+    {
+      "scope": "instrument",
+      "key": "6804",
+      "symbol": "ONTO",
+      "n": 5,
+      "wins": 5,
+      "sumRbp": 42029
+    },
+    {
+      "scope": "instrument",
+      "key": "6823",
+      "symbol": "P",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -10376
+    },
+    {
+      "scope": "instrument",
+      "key": "6844",
+      "symbol": "NVO",
+      "n": 3,
+      "wins": 1,
+      "sumRbp": -6946
+    },
+    {
+      "scope": "instrument",
+      "key": "7058",
+      "symbol": "CPU.ASX",
+      "n": 21,
+      "wins": 11,
+      "sumRbp": 6209
+    },
+    {
+      "scope": "instrument",
+      "key": "7078",
+      "symbol": "VOD.L",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -10040
+    },
+    {
+      "scope": "instrument",
+      "key": "7086",
+      "symbol": "TLS.ASX",
+      "n": 2,
+      "wins": 1,
+      "sumRbp": 84435
+    },
+    {
+      "scope": "instrument",
+      "key": "7103",
+      "symbol": "MP1.ASX",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 30338
+    },
+    {
+      "scope": "instrument",
+      "key": "7852",
+      "symbol": "AMKR",
+      "n": 6,
+      "wins": 5,
+      "sumRbp": 51729
+    },
+    {
+      "scope": "instrument",
+      "key": "7999",
+      "symbol": "SNOW",
+      "n": 3,
+      "wins": 1,
+      "sumRbp": -4317
+    },
+    {
+      "scope": "instrument",
+      "key": "8105",
+      "symbol": "CHPT",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 10898
+    },
+    {
+      "scope": "instrument",
+      "key": "8593",
+      "symbol": "GFS",
+      "n": 9,
+      "wins": 3,
+      "sumRbp": -9627
+    },
+    {
+      "scope": "instrument",
+      "key": "8804",
+      "symbol": "SNDK",
+      "n": 5,
+      "wins": 1,
+      "sumRbp": -30919
+    },
+    {
+      "scope": "instrument",
+      "key": "8814",
+      "symbol": "RBRK",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 10639
+    },
+    {
+      "scope": "instrument",
+      "key": "8962",
+      "symbol": "ENSG",
+      "n": 2,
+      "wins": 1,
+      "sumRbp": -448
+    },
+    {
+      "scope": "instrument",
+      "key": "8984",
+      "symbol": "NVMI",
+      "n": 3,
+      "wins": 1,
+      "sumRbp": -16437
+    },
+    {
+      "scope": "instrument",
+      "key": "9036",
+      "symbol": "IOVA",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 43530
+    },
+    {
+      "scope": "instrument",
+      "key": "9141",
+      "symbol": "ACLS",
+      "n": 2,
+      "wins": 1,
+      "sumRbp": -7449
+    },
+    {
+      "scope": "instrument",
+      "key": "9157",
+      "symbol": "RELX",
+      "n": 3,
+      "wins": 0,
+      "sumRbp": -19835
+    },
+    {
+      "scope": "instrument",
+      "key": "9287",
+      "symbol": "RIVN",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 16752
+    },
+    {
+      "scope": "instrument",
+      "key": "9425",
+      "symbol": "IONQ",
+      "n": 3,
+      "wins": 1,
+      "sumRbp": -11541
+    },
+    {
+      "scope": "instrument",
+      "key": "9434",
+      "symbol": "RMBS",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -677
+    },
+    {
+      "scope": "instrument",
+      "key": "9449",
+      "symbol": "SYM",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 5242
+    },
+    {
+      "scope": "instrument",
+      "key": "9453",
+      "symbol": "APLD",
+      "n": 2,
+      "wins": 0,
+      "sumRbp": -18315
+    },
+    {
+      "scope": "instrument",
+      "key": "9471",
+      "symbol": "CRDO",
+      "n": 1,
+      "wins": 0,
+      "sumRbp": -15000
+    },
+    {
+      "scope": "instrument",
+      "key": "9484",
+      "symbol": "VSH",
+      "n": 4,
+      "wins": 2,
+      "sumRbp": 18100
+    },
+    {
+      "scope": "instrument",
+      "key": "9544",
+      "symbol": "PENG",
+      "n": 7,
+      "wins": 2,
+      "sumRbp": -40939
+    },
+    {
+      "scope": "instrument",
+      "key": "9598",
+      "symbol": "PRCT",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 10028
+    },
+    {
+      "scope": "instrument",
+      "key": "9701",
+      "symbol": "RCKT",
+      "n": 1,
+      "wins": 1,
+      "sumRbp": 100000
+    },
+    {
+      "scope": "playbook_regime",
+      "key": "mean_reversion/choppy",
+      "n": 174,
+      "wins": 99,
+      "sumRbp": 803347
+    },
+    {
+      "scope": "playbook_regime",
+      "key": "spike_reversion_short/choppy",
+      "n": 46,
+      "wins": 15,
+      "sumRbp": -164285
+    },
+    {
+      "scope": "playbook_regime",
+      "key": "trend_breakdown_short/trending",
+      "n": 49,
+      "wins": 12,
+      "sumRbp": -227594
+    },
+    {
+      "scope": "playbook_regime",
+      "key": "trend_breakout/trending",
+      "n": 130,
+      "wins": 60,
+      "sumRbp": 355051
+    }
+  ],
+  "watchlist": [
+    {
+      "instrumentId": 1001,
+      "symbol": "AAPL",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1002,
+      "symbol": "GOOG",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1003,
+      "symbol": "META",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1004,
+      "symbol": "MSFT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1005,
+      "symbol": "AMZN",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1012,
+      "symbol": "CAT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1013,
+      "symbol": "CSCO",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1020,
+      "symbol": "IBM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1021,
+      "symbol": "INTC",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1022,
+      "symbol": "JNJ",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1027,
+      "symbol": "MRK",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1028,
+      "symbol": "PFE",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1035,
+      "symbol": "WMT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1041,
+      "symbol": "MA",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1045,
+      "symbol": "TM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1053,
+      "symbol": "NBIS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1069,
+      "symbol": "SMCI",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1111,
+      "symbol": "TSLA",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1112,
+      "symbol": "F",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1127,
+      "symbol": "NFLX",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1130,
+      "symbol": "MU",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1135,
+      "symbol": "ORCL",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1136,
+      "symbol": "LMT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1137,
+      "symbol": "NVDA",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1143,
+      "symbol": "AMGN",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1145,
+      "symbol": "CHKP",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1329,
+      "symbol": "RDDT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1356,
+      "symbol": "ARBE",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1364,
+      "symbol": "VFS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1365,
+      "symbol": "ARM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1452,
+      "symbol": "ABBV",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1461,
+      "symbol": "COST",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1465,
+      "symbol": "GILD",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1485,
+      "symbol": "QCOM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1501,
+      "symbol": "GM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1538,
+      "symbol": "EXC",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1545,
+      "symbol": "NOC",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1567,
+      "symbol": "LLY",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1578,
+      "symbol": "SO",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1594,
+      "symbol": "NEE",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1595,
+      "symbol": "AEP",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1604,
+      "symbol": "NRG",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1612,
+      "symbol": "FE",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1634,
+      "symbol": "TXN",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1641,
+      "symbol": "ETR",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1642,
+      "symbol": "D",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1667,
+      "symbol": "PEG",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1706,
+      "symbol": "AMAT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1730,
+      "symbol": "BWA",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1748,
+      "symbol": "ES",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1796,
+      "symbol": "NTAP",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1832,
+      "symbol": "AMD",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1839,
+      "symbol": "CRM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1906,
+      "symbol": "LRCX",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 1917,
+      "symbol": "RACE",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 2010,
+      "symbol": "AZN.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 2036,
+      "symbol": "GSK.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 2068,
+      "symbol": "REL.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 2113,
+      "symbol": "SGE.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 2128,
+      "symbol": "KNOS.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 2142,
+      "symbol": "OXIG.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 2155,
+      "symbol": "INF.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 2175,
+      "symbol": "SMSN.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 2456,
+      "symbol": "TU",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 2481,
+      "symbol": "CIFR",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 2727,
+      "symbol": "TEP.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 2874,
+      "symbol": "GEHC",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 2891,
+      "symbol": "OUST",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 3315,
+      "symbol": "TPG.ASX",
+      "market": "ASX"
+    },
+    {
+      "instrumentId": 3335,
+      "symbol": "NXT.ASX",
+      "market": "ASX"
+    },
+    {
+      "instrumentId": 3352,
+      "symbol": "PL",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 3353,
+      "symbol": "ONT.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 4067,
+      "symbol": "GSAT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4124,
+      "symbol": "PANW",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4173,
+      "symbol": "VIAV",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4232,
+      "symbol": "NVS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4236,
+      "symbol": "AVGO",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4244,
+      "symbol": "ASML",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4261,
+      "symbol": "DELL",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4268,
+      "symbol": "EQIX",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4289,
+      "symbol": "DLR",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4294,
+      "symbol": "ANET",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4306,
+      "symbol": "APTV",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4313,
+      "symbol": "MCHP",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4317,
+      "symbol": "KLAC",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4326,
+      "symbol": "CDNS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4329,
+      "symbol": "SNPS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4346,
+      "symbol": "FTNT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4358,
+      "symbol": "MRVL",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4363,
+      "symbol": "VST",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4389,
+      "symbol": "OKTA",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4403,
+      "symbol": "ZS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4421,
+      "symbol": "CIEN",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4434,
+      "symbol": "LITE",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4481,
+      "symbol": "TSM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 4489,
+      "symbol": "NIO",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 5045,
+      "symbol": "FSLY",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 5448,
+      "symbol": "RKT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 5491,
+      "symbol": "ASX",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 5506,
+      "symbol": "CRWD",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 5657,
+      "symbol": "SMTC",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 5712,
+      "symbol": "NET",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 5992,
+      "symbol": "IRM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6094,
+      "symbol": "COHR",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6168,
+      "symbol": "COIN",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6228,
+      "symbol": "ALGM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6294,
+      "symbol": "VKTX",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6400,
+      "symbol": "CGNX",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6434,
+      "symbol": "GOOGL",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6457,
+      "symbol": "LI",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6459,
+      "symbol": "LSCC",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6471,
+      "symbol": "MPWR",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6549,
+      "symbol": "TER",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6552,
+      "symbol": "TSEM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6597,
+      "symbol": "APLE",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6614,
+      "symbol": "BE",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6700,
+      "symbol": "XPEV",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6804,
+      "symbol": "ONTO",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6823,
+      "symbol": "P",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6844,
+      "symbol": "NVO",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 6885,
+      "symbol": "UMC",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 7020,
+      "symbol": "BRN.ASX",
+      "market": "ASX"
+    },
+    {
+      "instrumentId": 7058,
+      "symbol": "CPU.ASX",
+      "market": "ASX"
+    },
+    {
+      "instrumentId": 7078,
+      "symbol": "VOD.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 7086,
+      "symbol": "TLS.ASX",
+      "market": "ASX"
+    },
+    {
+      "instrumentId": 7101,
+      "symbol": "TLX.ASX",
+      "market": "ASX"
+    },
+    {
+      "instrumentId": 7103,
+      "symbol": "MP1.ASX",
+      "market": "ASX"
+    },
+    {
+      "instrumentId": 7778,
+      "symbol": "LFUS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 7852,
+      "symbol": "AMKR",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 7991,
+      "symbol": "PLTR",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 7999,
+      "symbol": "SNOW",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8105,
+      "symbol": "CHPT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8590,
+      "symbol": "RENT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8593,
+      "symbol": "GFS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8601,
+      "symbol": "CEG",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8632,
+      "symbol": "UPST",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8665,
+      "symbol": "TENB",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8666,
+      "symbol": "VRNS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8814,
+      "symbol": "RBRK",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8867,
+      "symbol": "VRT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8868,
+      "symbol": "CNXC",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8928,
+      "symbol": "SITM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8939,
+      "symbol": "QLYS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8952,
+      "symbol": "DIOD",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 8962,
+      "symbol": "ENSG",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9036,
+      "symbol": "IOVA",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9045,
+      "symbol": "UCTT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9085,
+      "symbol": "RKLB",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9110,
+      "symbol": "EXLS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9112,
+      "symbol": "SSTK",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9141,
+      "symbol": "ACLS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9157,
+      "symbol": "RELX",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9256,
+      "symbol": "LCID",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9270,
+      "symbol": "DLO",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9287,
+      "symbol": "RIVN",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9425,
+      "symbol": "IONQ",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9449,
+      "symbol": "SYM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9453,
+      "symbol": "APLD",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9465,
+      "symbol": "FIX",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9471,
+      "symbol": "CRDO",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9484,
+      "symbol": "VSH",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9518,
+      "symbol": "HIMS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9529,
+      "symbol": "WLY",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9544,
+      "symbol": "PENG",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9591,
+      "symbol": "RYTM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9598,
+      "symbol": "PRCT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9638,
+      "symbol": "PSNY",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9646,
+      "symbol": "FORM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9701,
+      "symbol": "RCKT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9840,
+      "symbol": "INOD",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 9917,
+      "symbol": "BLBD",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 10048,
+      "symbol": "HSAI",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 10085,
+      "symbol": "SRRK",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 10088,
+      "symbol": "ASTS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 10281,
+      "symbol": "VNDA",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 10305,
+      "symbol": "NRIX",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 10317,
+      "symbol": "AIP",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 10655,
+      "symbol": "RGTI",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 10736,
+      "symbol": "IREN",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 10881,
+      "symbol": "QBTS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 10965,
+      "symbol": "GSIT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 10967,
+      "symbol": "LUNR",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 11043,
+      "symbol": "MRAM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 11061,
+      "symbol": "GCTS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 11155,
+      "symbol": "MAQ.ASX",
+      "market": "ASX"
+    },
+    {
+      "instrumentId": 11178,
+      "symbol": "SMSD.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 11266,
+      "symbol": "IQE.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 11439,
+      "symbol": "NANO.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 11641,
+      "symbol": "KMK.L",
+      "market": "LSE"
+    },
+    {
+      "instrumentId": 12163,
+      "symbol": "INGM",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 12167,
+      "symbol": "CRWV",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 13583,
+      "symbol": "VOYG",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 14282,
+      "symbol": "ALAB",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 14284,
+      "symbol": "QUBT",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 14285,
+      "symbol": "TLN",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 14286,
+      "symbol": "FLY",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 14287,
+      "symbol": "TTAN",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 14360,
+      "symbol": "SERV",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 14422,
+      "symbol": "Q",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 14646,
+      "symbol": "7203.T",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 14669,
+      "symbol": "8015.T",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 15184,
+      "symbol": "MBX",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 15189,
+      "symbol": "SAIL",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 15192,
+      "symbol": "INFQ",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 15239,
+      "symbol": "SKHY",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 15585,
+      "symbol": "GENB",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 15611,
+      "symbol": "CBRS",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 15618,
+      "symbol": "SPCX",
+      "market": "NYSE"
+    },
+    {
+      "instrumentId": 15686,
+      "symbol": "DRO.ASX",
+      "market": "ASX"
+    }
+  ]
+}
